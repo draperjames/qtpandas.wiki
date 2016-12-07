@@ -1,5 +1,5 @@
 # How to contribute
-Many several other projects have extensive documentation on how to contribute. It is kind of difficult to improve on them so instead this section will contain links to suggested reading with some annotated highlights. Please log an issue if any of the links are dead.
+Many projects have extensive documentation on how to contribute. It's kind of difficult to improve on them so instead this section will contain links to suggested reading with some annotated highlights. Please log an issue if any of the links are dead.
 
 [Contributing to documentation on Pandas](https://github.com/pandas-dev/pandas/blob/master/doc/README.rst)
 
