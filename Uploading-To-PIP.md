@@ -29,4 +29,4 @@ You'll be prompted for you credentials. Enter them and then your done!
 You should delete the files created by twine if you expect to run twine again. It gets all pissy when you have a couple different version of the same package in the `dist` directory. All of the files have been marked in the .gitignore file so you won't have to worry about pushing them.
 
 # With travis.ci
-We can also automate the deployment to PIP with [travis](https://docs.travis-ci.com/user/deployment/pypi/). I(@draperjames) will try to implement this later one.
+We can also automate the deployment to PIP with [travis](https://docs.travis-ci.com/user/deployment/pypi/). I(@draperjames) will try to implement this later on.
