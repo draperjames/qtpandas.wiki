@@ -1,3 +1,6 @@
+# MAINTAINERS ONLY
+Make sure you have the appropriate permissions on your pip account. If you don't file an issue and @draperjames or @zbarge will get back to you.
+
 # Update the version number
 Make sure the version number has been altered accordingly.   
 ```
