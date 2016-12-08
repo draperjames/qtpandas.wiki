@@ -16,16 +16,14 @@ Derived from this [stackoverflow question](http://stackoverflow.com/questions/38
 
 ## Using [twine](https://github.com/pypa/twine)
 
-1. Open the command prompt and cd to your build directory.
-
-2. Create your distribution.
+1. Open the command prompt and cd to your build directory.    
+2. Create your distribution.    
 ```
 python setup.py sdist bdist_wheel
-```
-
-3. Upload packages  
+```    
+3. Upload packages   
 ```
 twine upload dist/*
 ```
-And your done!   
+You'll be prompted for you credentials. Enter them and then your done!   
 You should delete the files created by twine if you expect to run twine again. It gets all pissy when you have a couple different version of the same package in the `dist` directory. All of the files have been marked in the .gitignore file so you won't have to worry about pushing them.
