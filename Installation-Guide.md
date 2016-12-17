@@ -1,5 +1,3 @@
-# Installation - Development
-
 If you've forked QtPandas or are contributing to the source, these are the recommended guidelines
 for working on the project.
 
