@@ -28,7 +28,7 @@ Google it, maybe I'll post a link soon
 
 ##Cloning QtPandas
 
-    git clone https:/github/<user>/qtpandas.git # Replace <user> with the name of the repo you're working.
+    git clone https://github/<user>/qtpandas.git # Replace <user> with the name of the repo you're working.
     cd qtpandas
     python setup.py install
 
