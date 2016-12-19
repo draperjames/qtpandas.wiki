@@ -21,8 +21,7 @@ Activate the virtual environment:
 
 	
 ## Install Pyside or Qt4
-Google it, maybe I'll post a link soon
-	
+See [How to install Pyside and PyQt](https://github.com/draperjames/qtpandas/wiki/How-to-install--PySide-and-PyQt) in our wiki.
 
 ##Cloning QtPandas
 
